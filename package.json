@@ -1,0 +1,22 @@
+{
+  "name": "smartread-ai",
+  "version": "1.0.0",
+  "description": "AI 阅读总结与问答助手，支持 Demo 模式与真实 API 模式。",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "summary",
+    "reading-assistant",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  }
+}
